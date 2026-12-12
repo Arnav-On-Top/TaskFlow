@@ -1,23 +1,5 @@
-# react
+A React, TypeScript and OpenTUI terminal based task managed where users and add, edit, delete, search and track throught the added tasks. Users can refer to the list of commands below the terminal UI to help use the application. 
 
-Requires [Bun](https://bun.sh/) 1.3.14 or later. See the [OpenTUI runtime support documentation](https://opentui.com/docs/getting-started/runtime-support/) for platform requirements.
+Download the .exe file in releases to run the application in your terminal.
 
-To install dependencies:
-
-```bash
-bun install
-```
-
-To run:
-
-```bash
-bun dev
-```
-
-To typecheck:
-
-```bash
-bun run typecheck
-```
-
-This project was created using `bun create tui`. [create-tui](https://github.com/msmps/create-tui) is the easiest way to get started with OpenTUI.
+Built as a project for Hack Club's TTY YSWS [You Ship We Ship] Program.
